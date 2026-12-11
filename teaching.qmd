@@ -2,25 +2,90 @@
 title: "Teaching & Mentoring"
 ---
 
-## Courses taught (Instructor of Record, Oregon State University)
+::: {.lead}
+**Helping students ask the right questions, work as a team and apply engineering fundamentals to real problems.**
+:::
 
-- **Strength of Materials** (ENGR 213), Spring 2027 (scheduled)
-- **Graduate Thermodynamics** (CHE 537), Spring 2026
-- **Thermodynamics** (CHE 311), Sep 2023 – Dec 2023 and Jan 2024 - Mar 2024
+## How I teach
 
-## Courses Assited (Graduate Teaching Assistant, Oregon State University)
-- **Thermodyamics** (CHE 311), Fall 2017, Mentor: Dr. Chih-Hung Chang
-- **Energy Balances** (CBEE 212), Winter 2018, Mentor: Dr. Adam Higgins
-- **Transport Phenomena III** (CHE 333), Spring 2018, Mentor: Dr. Greg Rorrer
+I build my classes around active learning: short problem-solving sessions, small-group work and open-ended case studies, so that students practice thinking like engineers rather than only listening. I use several kinds of assessment, including quizzes, homework, participation and projects, because a single exam rarely shows everything a student has learned.
 
-## Mentoring
+I also adjust my teaching based on what students tell me. As a first-time instructor, I relied on open whole-class discussion, and anonymous feedback showed that some students felt overshadowed. I added structured small-group work and anonymous digital responses before discussions, and participation became much broader.
 
-- Mentored **25+ undergraduate and community-college students** in research and STEM programs, including URSA Engage, the Intel Internship, the Johnson Internship Program and STEM Leaders.
-- Mentees are coauthors on manuscripts in preparation, including the OPENDiMSO open-source platform.
-- Led pedagogy training for undergraduate learning assistants.
-- Trained undergraduates in COMSOL modeling (Lamar University).
+## Courses
 
-## Service
+:::: {.grid}
+::: {.g-col-12 .g-col-md-6 .how-card}
+#### Graduate Thermodynamics · CHE 537
+*Instructor of record · Oregon State University · Spring 2026*
 
-- Peer reviewer: *Additive Manufacturing*, *Scientific Reports*, *Journal of Materials Research*
-- Volunteer, Northwest Science and Engineering Fair, 2021 
+Graduate-level thermodynamics for chemical engineering students.
+:::
+::: {.g-col-12 .g-col-md-6 .how-card}
+#### Chemical Engineering Thermodynamics I · CHE 311
+*Instructor of record · Oregon State University · 2023–2024*
+
+Introduced active learning and team-based recitation sessions built around case studies and open-ended problems.
+:::
+::: {.g-col-12 .g-col-md-6 .how-card}
+#### Strength of Materials · ENGR 213
+*Instructor of record · Oregon State University · Spring 2027 (scheduled)*
+
+Core engineering course on stress, strain and the behavior of materials under load.
+:::
+::: {.g-col-12 .g-col-md-6 .how-card}
+#### Graduate teaching assistant
+*Oregon State University · 2017–2018*
+
+Led recitation sessions on problem solving and open-ended conceptual questions in three courses:
+
+[Thermodynamics]{.chip} [Energy balances]{.chip} [Transport phenomena]{.chip}
+:::
+::::
+
+## How I mentor
+
+I have mentored more than 25 undergraduate and community-college students in research, through programs including:
+
+[URSA Engage]{.chip} [Intel Internship]{.chip} [Johnson Internship Program]{.chip} [STEM Leaders]{.chip}
+
+I adapt my approach to where each student is:
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-compass glance-icon"></i>
+
+#### Getting started
+For first-year students still choosing a field, I introduce chemical engineering and walk them through the research process, from reading the literature to running experiments and analyzing data.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-diagram-3 glance-icon"></i>
+
+#### Designing experiments
+Juniors and seniors develop their own experimental plans from the literature, run them, and learn to communicate their results clearly.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-rocket-takeoff glance-icon"></i>
+
+#### Leading projects
+Advanced students take ownership of a project. I set the direction and step in when they hit obstacles.
+:::
+::::
+
+## Student outcomes
+
+My undergraduate mentees are coauthors on two manuscripts in preparation, including the OPENDiMSO open-source platform.
+
+<!-- ADD MENTEES HERE once they agree, one line each, for example:
+**Jane D.** · B.S. Chemical Engineering 2025 · OPENDiMSO platform → now PhD student at XYZ University
+> "Quote from the student." -->
+
+## Teaching development
+
+I completed teaching workshops and a future-faculty program at Carnegie Mellon University, and I led pedagogy training for undergraduate learning assistants at Oregon State.
+
+<!-- ADD TEACHING EVALUATION RESULTS HERE if you want, e.g. "Overall instructor rating: 4.8/5 (CHE 311)". -->
+
+## Looking ahead
+
+I plan to bring AI and machine learning into chemical engineering courses, both through new kinds of homework problems and through low-cost "self-driving" lab exercises built on open-source tools like OPENDiMSO.

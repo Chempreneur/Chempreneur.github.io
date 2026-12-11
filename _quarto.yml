@@ -14,8 +14,8 @@ website:
         href: research.qmd
       - text: Publications
         href: publications.qmd
-      - text: Projects
-        href: projects.qmd
+      - text: Broader Impact
+        href: innovation.qmd
       - text: Teaching
         href: teaching.qmd
   page-footer:

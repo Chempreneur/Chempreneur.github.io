@@ -25,7 +25,7 @@ Vinay is a Research Associate in the School of Chemical, Biological and Environm
 
 ::: {.side-section}
 #### Research interests
-[Additive manufacturing]{.chip} [Microreactors]{.chip} [Nanomanufacturing]{.chip} [Multi-materials]{.chip} [Sustainable materials]{.chip} [In-situ monitoring]{.chip} [Frugal twins]{.chip}
+[Additive manufacturing]{.chip} [Microreactors]{.chip} [Nanomanufacturing]{.chip} [Multi-material]{.chip} [Sustainable materials]{.chip} [In-situ monitoring]{.chip} [Frugal twins]{.chip}
 :::
 
 ::: {.side-section}
@@ -37,7 +37,7 @@ Vinay is a Research Associate in the School of Chemical, Biological and Environm
 
 ::::: {.g-col-12 .g-col-lg-8 .about-main}
 
-I am a chemical engineer working on **materials formulations, surface engineering, sustainable materials and advanced manufacturing**. I combine experimental research, physics-based modeling and industrial collaboration to develop functional materials and processes that scale.
+I am a chemical engineer working on **materials formulation, surface engineering, sustainable materials and advanced manufacturing**. I combine experimental research, physics-based modeling and industrial collaboration to develop functional materials and processes that scale.
 
 ## Highlights
 
@@ -52,7 +52,7 @@ I am a chemical engineer working on **materials formulations, surface engineerin
       <div class="hl-slide"><span class="hl-tag">Award</span><span class="hl-date">2026</span><p>Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).</p></div>
     </div>
     <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Commercialization</span><span class="hl-date">2026</span><p>Accelerator Innovation and Development (AID) Fund team award to build a commercialization prototype.</p></div>
+      <div class="hl-slide"><span class="hl-tag">Commercialization</span><p>Two Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.</p></div>
     </div>
     <div class="carousel-item">
       <div class="hl-slide"><span class="hl-tag">Teaching</span><span class="hl-date">2026</span><p>Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.</p></div>
@@ -61,7 +61,7 @@ I am a chemical engineer working on **materials formulations, surface engineerin
       <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2026</span><p>Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in <em>Small Methods</em>.</p></div>
     </div>
     <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Perspective on solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
+      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Review of solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
     </div>
     <div class="carousel-item">
       <div class="hl-slide"><span class="hl-tag">Fellowship</span><span class="hl-date">2024</span><p>Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.</p></div>

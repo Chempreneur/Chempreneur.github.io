@@ -1,0 +1,112 @@
+---
+title: "Broader Impact"
+---
+
+::: {.lead}
+**Research that reaches beyond the lab.**
+:::
+
+## From research to impact
+
+I see commercialization as part of good research: talking to the people who will use a technology sharpens the questions I ask in the lab. With V-MAND, our team is following that path from invention toward real use:
+
+```{=html}
+<div class="path">
+  <div class="path-step">
+    <div class="path-num">1</div>
+    <span class="path-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="1.5" width="10" height="5" rx="1"/><path d="M8 6.5 10.6 11.5h2.8L16 6.5"/><g fill="currentColor" stroke="none"><circle cx="12" cy="14.2" r="1.05"/><circle cx="9.8" cy="16.8" r=".95"/><circle cx="14.2" cy="16.8" r=".95"/><circle cx="12" cy="18.6" r=".9"/><circle cx="7.8" cy="19.8" r=".85"/><circle cx="16.2" cy="19.8" r=".85"/><circle cx="10.4" cy="21.6" r=".8"/><circle cx="13.6" cy="21.6" r=".8"/><circle cx="6" cy="22.6" r=".7"/><circle cx="18" cy="22.6" r=".7"/></g></svg></span>
+    <div class="path-title">Invent</div>
+    <div class="path-text">V-MAND co-invented: solvent-free generation and printing of nanomaterials</div>
+  </div>
+  <div class="path-arrow"><i class="bi bi-arrow-right"></i></div>
+  <div class="path-step">
+    <div class="path-num">2</div>
+    <i class="bi bi-file-earmark-lock2 path-icon"></i>
+    <div class="path-title">Protect</div>
+    <div class="path-text">Two U.S. patent applications, one allowed</div>
+  </div>
+  <div class="path-arrow"><i class="bi bi-arrow-right"></i></div>
+  <div class="path-step">
+    <div class="path-num">3</div>
+    <i class="bi bi-chat-square-quote path-icon"></i>
+    <div class="path-title">Listen</div>
+    <div class="path-text">Regional NSF I-Corps: 20 customer discovery interviews</div>
+  </div>
+  <div class="path-arrow"><i class="bi bi-arrow-right"></i></div>
+  <div class="path-step">
+    <div class="path-num">4</div>
+    <i class="bi bi-tools path-icon"></i>
+    <div class="path-title">Prototype</div>
+    <div class="path-text">Two Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype</div>
+  </div>
+  <div class="path-arrow"><i class="bi bi-arrow-right"></i></div>
+  <div class="path-step">
+    <div class="path-num">5</div>
+    <i class="bi bi-check2-circle path-icon"></i>
+    <div class="path-title">Validate</div>
+    <div class="path-text">National NSF I-Corps (2027): 100 more interviews to test product–market fit</div>
+  </div>
+</div>
+```
+
+I will also take part in a second Regional I-Corps cohort next term. These experiences shape how I plan research: I start from real-world needs, build partnerships early, and train students to think about how their work can reach practice.
+
+## Patents & inventions
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-4 .how-card}
+<span class="glance-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="1.5" width="10" height="5" rx="1"/><path d="M8 6.5 10.6 11.5h2.8L16 6.5"/><g fill="currentColor" stroke="none"><circle cx="12" cy="14.2" r="1.05"/><circle cx="9.8" cy="16.8" r=".95"/><circle cx="14.2" cy="16.8" r=".95"/><circle cx="12" cy="18.6" r=".9"/><circle cx="7.8" cy="19.8" r=".85"/><circle cx="16.2" cy="19.8" r=".85"/><circle cx="10.4" cy="21.6" r=".8"/><circle cx="13.6" cy="21.6" r=".8"/><circle cx="6" cy="22.6" r=".7"/><circle cx="18" cy="22.6" r=".7"/></g></svg></span>
+
+#### Print head for printing nanomaterials
+A print head for depositing nanomaterials directly onto a surface.
+
+*U.S. patent application 17/814,914 (US20230034642A1), application allowed · co-inventor*
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<span class="glance-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="1.5" width="10" height="5" rx="1"/><path d="M8 6.5 10.6 11.5h2.8L16 6.5"/><g fill="currentColor" stroke="none"><circle cx="12" cy="14.2" r="1.05"/><circle cx="9.8" cy="16.8" r=".95"/><circle cx="14.2" cy="16.8" r=".95"/><circle cx="12" cy="18.6" r=".9"/><circle cx="7.8" cy="19.8" r=".85"/><circle cx="16.2" cy="19.8" r=".85"/><circle cx="10.4" cy="21.6" r=".8"/><circle cx="13.6" cy="21.6" r=".8"/><circle cx="6" cy="22.6" r=".7"/><circle cx="18" cy="22.6" r=".7"/></g></svg></span>
+
+#### Apparatus for nanomaterial generation and printing
+An apparatus that generates nanomaterials and prints them in a single, solvent-free step.
+
+*U.S. provisional patent application 63/556,805, 2024 · co-inventor*
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-bezier2 glance-icon"></i>
+
+#### Composite wires for additive manufacturing
+Composite wire feedstock for printing functional alloys by additive manufacturing.
+
+*Oregon State University invention disclosure OSU-24-23, 2024 · co-inventor*
+:::
+::::
+
+## Working with industry
+
+Much of my research has been shaped by industry needs. As a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University, I worked with an industry partner on processing methods for highly conductive substrates used in thermal management of AI chips. At Oregon State, I have contributed to scale-up and commercialization planning for vapor-phase printing. Earlier, as a chemical engineering intern at Sika Sarnafil, I worked with production and R&D teams to reduce polymer-extrusion defects and improve membrane quality.
+
+## Beyond the lab
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-unlock glance-icon"></i>
+
+#### Affordable, open tools
+I build low-cost, open-source tools so that small labs, small companies and classrooms can afford automation. OPENDiMSO turns a consumer 3D printer into a platform that dispenses and mixes liquids and records spectra, and my frugal twins bring real-time process monitoring within reach of modest budgets.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-people glance-icon"></i>
+
+#### Workforce & access
+As a first-generation college graduate, I want research to be open to students from every path. I have brought community-college and undergraduate students into research through programs such as URSA Engage, the Intel Internship, the Johnson Internship Program and STEM Leaders, helping build the next semiconductor and manufacturing workforce.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+<i class="bi bi-journal-check glance-icon"></i>
+
+#### Service to the field
+I review manuscripts for *Additive Manufacturing*, *Scientific Reports* and the *Journal of Materials Research*.
+:::
+::::
+
+::: {.cta-box}
+**Interested in collaboration, licensing or industry partnerships?** [Get in touch →](mailto:doddapav@oregonstate.edu)
+:::
