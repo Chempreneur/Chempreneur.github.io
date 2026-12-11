@@ -3,53 +3,45 @@ title: "Research"
 ---
 
 ::: {.lead}
-**What if you could print a functional material exactly where it is needed, with no solvent, no mask and almost no waste?**
+**Putting the right material in the right place.**
 :::
 
-Most of the materials inside a chip, a heat exchanger or a solar cell are made in large batches and then cut, etched or machined down to size. Much of that material is thrown away. I work on the opposite approach: **building functional materials bottom-up, one layer and one location at a time**, and on the models and data that make these processes reliable enough for industry.
+From nanostructured films to metal parts that combine two materials, my work focuses on controlling where and how materials are deposited. I combine materials chemistry, microreactor and printing processes, and physics-based models, and I enjoy the challenge of turning them into scalable, commercial technologies.
 
 ::: {.goal-box}
 #### My goal
-Make advanced manufacturing **cleaner, cheaper and more precise** by combining materials chemistry, printing and deposition processes, and physics-based models, and by taking these ideas from the lab bench to industrial partners.
+To make materials manufacturing more precise and scalable, and to turn promising lab processes into technologies that can reach the real world.
 :::
-
----
 
 ## What I work on
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 1 · Printing without ink
-**Solventless, vapor-phase printing of nanomaterials**
+### 1 · Making materials right where they are needed
+**Microreactor-assisted deposition**
 
-Conventional printed electronics rely on inks full of solvents and additives that must be burned off afterwards. I help develop printers that create nanomaterials in the gas phase and deposit them directly onto a surface, giving cleaner films and more choice of materials.
+Most thin films are made in large batches and then patterned, which wastes much of the material. Microreactor-assisted deposition takes a different approach: it produces reactive species continuously and delivers them only where the film is needed.
 
-- Co-inventor on a print head and a nanomaterial-generation apparatus (one U.S. patent application allowed, one provisional application filed)
-- Now using localized chemical vapor deposition to grow metal-oxide films and control their structure layer by layer
-- Working with industry partners on scale-up and commercialization
+Our group, led by Prof. Chih-hung Chang, developed two solution-based versions of this process: microreactor-assisted solution deposition (MASD) and microreactor-assisted nanomaterial deposition (MAND). Working with undergraduate researchers, I am extending both by automating them with real-time monitoring of film growth, and by adapting them to coat powders for catalysis.
 
-[Read more: review in *Advanced Functional Materials* (2025) →](publications.qmd)
+I also co-invented V-MAND, a solvent-free version that works in the vapor phase, and I am a co-inventor on its print head and nanomaterial-generation apparatus (one U.S. patent application allowed, one provisional filed). I now use V-MAND to deposit metal-oxide films with controlled structure, and I am working with industry partners to scale it up.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="38%"}
-<!-- Upload files/research-vapor.jpg, then delete the two comment markers around the next line -->
-<!-- ![Vapor-phase printing of a nanostructured film.](files/research-vapor.jpg) -->
+<!-- To show a figure: upload the image to files/, then remove the comment markers around the line below. -->
+<!-- ![Microreactor-assisted deposition.](files/research-deposition.jpg) -->
 :::
 ::::
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 2 · Two metals, one print
-**Multimetal and composite 3D printing**
+### 2 · Voxel-level control in metal additive manufacturing
+**Placing a second material exactly where it is needed**
 
-Metal 3D printers usually print a single alloy. Many applications, though, need a part that is strong in one place and highly conductive in another. I engineered an inkjet system that "dopes" a laser powder bed fusion printer, adding a second material only where it is needed and wasting almost none.
+Metal 3D printers usually print a single alloy, yet many applications need a part that is strong in one place and highly conductive in another. Our team engineered an inkjet system that "dopes" a laser powder bed fusion printer, adding a second material voxel by voxel, only where it is needed and with almost no waste.
 
-- Stainless steel–copper composites with much higher thermal conductivity than steel alone
-- An oxide-dispersion-strengthened steel microchannel heat exchanger
-- Now extending the idea to coated and core-sheath wire feedstock for directed energy deposition
-
-[Read more: papers in *Additive Manufacturing*, *J. Manuf. Sci. Eng.* →](publications.qmd)
+My role was to develop the ink formulations for the inkjet and material jetting systems and to test laser-based strategies for converting the printed precursors into the target material. With this approach, we made stainless steel–copper composites with much higher thermal conductivity than steel alone, as well as an oxide-dispersion-strengthened steel microchannel heat exchanger. We are now extending this control to coated and core-sheath wire feedstock for directed energy deposition.
 :::
 ::: {.column width="4%"}
 :::
@@ -60,31 +52,12 @@ Metal 3D printers usually print a single alloy. Many applications, though, need 
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 3 · Keeping chips cool and connected
-**Materials and processes for semiconductors**
-
-Chips for AI produce intense, concentrated heat, and the metal wiring inside them keeps shrinking. At Carnegie Mellon, I designed nanomaterial inks and heat-transfer models for chip-package thermal management, and worked with industrial partners on heat spreaders for AI chips. At Oregon State, I am building a *frugal twin*, a low-cost digital model, of the electrodeposition process used to form metal interconnects.
-
-- Data-driven ink formulation combined with physics-based thermal models
-- Plasma focused ion beam protocols for inspecting complex 3D-printed structures
-- Low-cost process monitoring and modeling for electrodeposition
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="38%"}
-<!-- ![Heat spreader / interconnect sample.](files/research-semiconductor.jpg) -->
-:::
-::::
-
-:::: {.columns .research-row}
-::: {.column width="58%"}
-### 4 · From waste to resource
+### 3 · From waste to resource
 **Sustainable materials and open-source tools**
 
-Manufacturing should not only be precise but also sustainable. I research ways to turn waste streams into useful materials, as part of a DHS-ARI project and a winning team in NASA's Lunar Recycle Challenge. With undergraduate researchers, I also built **OPENDiMSO**, a low-cost, open-source platform made from a consumer 3D printer that dispenses and mixes liquids, records spectra and helps optimize chemistry with a human in the loop.
+Manufacturing should be sustainable as well as precise. I research ways to turn waste streams into useful materials, and I am a member of the team that won Phase I (2025) and the Phase II Milestone Round (2026) of NASA's Lunar Recycle Challenge.
 
-- NASA Lunar Recycle Challenge: Phase I winner (2025) and Phase II Milestone Round winner (2026)
-- Open hardware that makes lab automation affordable for small labs and classrooms
+With undergraduate researchers, I also built OPENDiMSO, a low-cost, open-source platform made from a consumer 3D printer. It dispenses and mixes liquids, records spectra and helps optimize chemistry with a human in the loop, making lab automation affordable for small labs and classrooms.
 :::
 ::: {.column width="4%"}
 :::
@@ -93,39 +66,26 @@ Manufacturing should not only be precise but also sustainable. I research ways t
 :::
 ::::
 
----
-
 ## How I work
 
 :::: {.grid}
 ::: {.g-col-12 .g-col-md-4 .how-card}
 #### Make it
-Formulate inks and precursors, then print and deposit them with inkjet, aerosol jet, direct-ink writing, CVD, electrodeposition and laser processing.
+A good material starts with the right precursor. I design inks, solutions and vapor sources, and the deposition processes that turn them into films, coatings and parts.
 :::
 ::: {.g-col-12 .g-col-md-4 .how-card}
 #### Model it
-Use finite element models of heat transfer, fluid flow and reaction kinetics (COMSOL, ANSYS, Python) to understand and optimize each process.
+Experiments show what happens; models explain why. I simulate heat transfer, fluid flow and reactions to guide each experiment and cut down trial and error.
 :::
 ::: {.g-col-12 .g-col-md-4 .how-card}
 #### Scale it
-Work with industry on patents, scale-up and commercialization, so that lab results become real products.
+A lab result has real impact only when it can scale. I automate processes, protect ideas through patents, and build prototypes toward commercial use.
 :::
 ::::
 
 ## Where this can go
 
-- Printed metal interconnects and thin films for **semiconductor packaging**
-- Lightweight, high-performance **heat exchangers** and heat spreaders
-- **Solar-thermal** and energy materials made by scalable, low-waste routes
-- **Recycling and in-space manufacturing** from waste feedstocks
-- **Affordable lab automation** for research and teaching
-
-## Funding & recognition
-
-- Gordon and Betty Moore Foundation postdoctoral funding, 2026–2027
-- NASA Lunar Recycle Challenge, winning team: Phase I (2025) and Phase II Milestone Round (2026)
-- Accelerator Innovation and Development (AID) Fund, commercialization prototype team award, 2026
-- Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University, 2024
+These processes can lead to catalysts with precisely engineered surfaces, multimetal parts and heat exchangers that combine strength with thermal performance, metal-oxide films for energy devices, useful resources recovered from waste, and affordable automation for research and teaching labs.
 
 ::: {.cta-box}
 **Interested in collaborating, hiring, or joining a project?** [Get in touch →](mailto:doddapav@oregonstate.edu) · [See all publications →](publications.qmd)
