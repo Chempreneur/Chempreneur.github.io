@@ -2,11 +2,6 @@
 title: "Teaching & Mentoring"
 ---
 
-## Teaching philosophy
-
-<!-- Add 2–3 sentences from your teaching statement. -->
-Full statement: [PDF](files/teaching-statement.pdf)
-
 ## Courses taught (Instructor of Record, Oregon State University)
 
 - **Strength of Materials** (ENGR 213), Spring 2027 (scheduled)
