@@ -10,7 +10,7 @@ about:
       href: mailto:doddapav@oregonstate.edu
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/YOUR-PROFILE
+      href: https://www.linkedin.com/in/v-vinay-k-doddapaneni-ph-d-842a4b147/
     - text: Google Scholar
       href: https://scholar.google.com/citations?user=YOUR-ID
     - icon: github
