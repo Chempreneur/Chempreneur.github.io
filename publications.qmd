@@ -27,7 +27,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
 
 [10] **V.V.K. Doddapaneni**, H.-Y. Jun, A. Chang, C.-H. Chang, C.-H. Choi. Microfluidics enabled controlled reaction, assembly and exfoliation of inorganic nanomaterials. *CrystEngComm*, 25, 5606, 2023. [DOI](https://doi.org/10.1039/d3ce00520h)
 
-[11] **V.V.K. Doddapaneni†**, K. Lee†, H.E. Aysal, B.K. Paul, S. Pasebani, K.A. Sierros, C.E. Okwudire, C.-H. Chang. A review on progress, prospects and challenges of material jetting of copper and tungsten. *Nanomaterials*, 13(16), 2303, 2023. [DOI]((https://doi.org/10.3390/nano13162303)
+[11] **V.V.K. Doddapaneni†**, K. Lee†, H.E. Aysal, B.K. Paul, S. Pasebani, K.A. Sierros, C.E. Okwudire, C.-H. Chang. A review on progress, prospects and challenges of material jetting of copper and tungsten. *Nanomaterials*, 13(16), 2303, 2023. [DOI](https://doi.org/10.3390/nano13162303)
 
 [12] S. Mirzababaei, **V.V.K. Doddapaneni**, K. Lee, G.E. Paul, H. Pirgazi, K. Tan, O. Ertorer, C.-H. Chang, B.K. Paul, S. Pasebani. Remarkable enhancement in thermal conductivity of stainless steel leveraging metal composite laser powder bed fusion: 316L SS–Cu. *Additive Manufacturing*, 70, 103576, 2023. [DOI](https://doi.org/10.1016/j.addma.2023.103576)
 
