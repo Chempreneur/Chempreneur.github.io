@@ -18,8 +18,6 @@ website:
         href: projects.qmd
       - text: Teaching
         href: teaching.qmd
-      - text: CV
-        href: cv.qmd
   page-footer:
     center: "© 2026 V. Vinay K. Doddapaneni · Built with Quarto"
 
