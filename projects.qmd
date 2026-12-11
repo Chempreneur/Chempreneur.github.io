@@ -1,0 +1,10 @@
+---
+title: "Projects"
+listing:
+  contents: projects/*.qmd
+  type: grid
+  sort: "date desc"
+  fields: [title, description, categories]
+---
+
+Applied projects, prototypes and industry collaborations. Each card covers the problem, my role, the tools I used and the outcome.

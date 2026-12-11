@@ -1,0 +1,74 @@
+---
+title: "Publications"
+---
+
+**Bold** = me · † = equal contribution · \* = corresponding author.
+Full list on [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID).
+
+## Peer-reviewed journal articles
+
+[1] Y. Kwak, G.-Y. Kim, W.-S. Lee, **V.V.K. Doddapaneni**, C.-H. Chang, C.-H. Choi. Hydrothermal-assisted high-yield production of large-area Ti₃C₂Tₓ MXene for high-performance transparent conductive and EMI-shielding films. *Small Methods*, 2026, e70895. [DOI](https://doi.org/10.1002/smtd.70895)
+
+[2] Y. He, J. Dhas, K. Lee, M. Ghayoor, **V.V.K. Doddapaneni**, A. Escher, S. Pasebani, B.K. Paul, C.-H. Chang. Insights on enhancing the adhesion of inkjet-printed europium-doped yttrium oxide by tailoring interfacial bonding environments. *Materials & Design*, 2025.
+
+[3] **V.V.K. Doddapaneni**, C. Song, J. Dhas, N. Cheng, I. Camp, A. Chang, C. Pan, B.K. Paul, S. Pasebani, Z. Feng, K.A. Sierros, C.-H. Chang. Beyond solution printing technologies: unveiling innovations and advancements in solventless printing. *Advanced Functional Materials*, 2025, 2423498.
+
+[4] Z. Wang, S. Yang, S. Lawson, C.-H. Tsai, **V.V.K. Doddapaneni**, M. Albert, B. Sutton, C.-H. Chang, S. Pasebani, D. Xu. Multiscale modeling of nanoparticle precipitation in oxide dispersion strengthened steels produced by laser powder bed fusion. *Materials*, 2024.
+
+[5] B. Chun, **V.V.K. Doddapaneni**, M. Lucero, C. Pan, Z. Gao, Z. Feng, R. Malhotra, C.-H. Chang. Microreactor assisted soft lithography of nanostructured antimony sulfide thin film patterns: nucleation, growth and application in solid state batteries. *Energy Advances*, 2024.
+
+[6] Z. Gao, **V.V.K. Doddapaneni**, C. Pan, R. Malhotra, C.-H. Chang. Microreactor assisted soft lithography for rapid and inexpensive patterning of nanostructured ZnO/CuO heterojunctions. *Advanced Engineering Materials*, 240112, 2024.
+
+[7] K. Lee, M. Ghayoor, **V.V.K. Doddapaneni**, B.K. Paul, K. Noma, B. Fronk, S. Pasebani, C.-H. Chang. Inkjet-doped laser powder bed fusion of an oxide dispersion strengthened 304L stainless steel microchannel heat exchanger. *Journal of Manufacturing Science and Engineering*, 146, 091008, 2024.
+
+[8] K. Lee†, **V.V.K. Doddapaneni†**, S. Mirzababaei, S. Pasebani, C.-H. Chang, B.K. Paul. Multimetal additive manufacturing of selectively doped 316L stainless steel–copper composites using hybrid laser powder bed fusion. *Additive Manufacturing*, 86, 104202, 2024.
+
+[9] Z. Wang, S. Yang, S. Lawson, **V.V.K. Doddapaneni**, M. Albert, B. Sutton, C.-H. Chang, S. Pasebani, D. Xu. Atomic diffusivities of yttrium, titanium and oxygen calculated by ab initio molecular dynamics in molten 316L oxide dispersion strengthened steel fabricated via additive manufacturing. *Materials*, 17(7), 1543, 2024.
+
+[10] **V.V.K. Doddapaneni**, H.-Y. Jun, A. Chang, C.-H. Chang, C.-H. Choi. Microfluidics enabled controlled reaction, assembly and exfoliation of inorganic nanomaterials. *CrystEngComm*, 25, 5606, 2023.
+
+[11] **V.V.K. Doddapaneni†**, K. Lee†, H.E. Aysal, B.K. Paul, S. Pasebani, K.A. Sierros, C.E. Okwudire, C.-H. Chang. A review on progress, prospects and challenges of material jetting of copper and tungsten. *Nanomaterials*, 13(16), 2303, 2023.
+
+[12] S. Mirzababaei, **V.V.K. Doddapaneni**, K. Lee, G.E. Paul, H. Pirgazi, K. Tan, O. Ertorer, C.-H. Chang, B.K. Paul, S. Pasebani. Remarkable enhancement in thermal conductivity of stainless steel leveraging metal composite laser powder bed fusion: 316L SS–Cu. *Additive Manufacturing*, 70, 103576, 2023.
+
+[13] **V.V.K. Doddapaneni**, J.A. Dhas, A. Chang, C.-H. Choi, S.-Y. Han, B.K. Paul, C.-H. Chang. Transformation, reaction and organization of functional nanostructures using solution-based microreactor-assisted nanomaterial deposition of solar photovoltaics. *MRS Energy & Sustainability*, 9, 407, 2022.
+
+[14] K. Lee, **V.V.K. Doddapaneni**, S. Mirzababaei, S. Pasebani, C.-H. Chang, B.K. Paul. Synthesis of a 316L stainless steel–copper composite by laser melting. *Additive Manufacturing Letters*, 3, 100058, 2022.
+
+[15] **V.V.K. Doddapaneni**, K. Lee, T.T. Colbert, S. Mirzababaei, B.K. Paul, S. Pasebani, C.-H. Chang. A scalable solution route to porous networks of nanostructured black tungsten. *Nanomaterials*, 11(9), 2304, 2021.
+
+## Under review
+
+[16] C. Tsai, **V.V.K. Doddapaneni**, S. Yang, Z. Wang, S. Pasebani, D. Xu, M. Albert, C.-H. Chang. Oxide-coated 316L SS wire feedstock for metal matrix composites: coating chemistry and melt pool characteristics. *Applied Surface Science Advances*, under review.
+
+[17] C. Tsai, S. Yang, L. Bhatt, A. Escher, B. Kim, S. Chaudhary, C. Pan, K. Lee, S. Pasebani, M. Albert, C.-H. Chang, **V.V.K. Doddapaneni\***. Microstructure, tensile behavior and thermal properties of 316L SS–Cu composites fabricated via core-sheath wire directed energy deposition. *Materials Science and Engineering: A*, under review.
+
+## In preparation
+
+[18] P. Borne, Q. Clarke, **V.V.K. Doddapaneni\***. OPENDiMSO: Ender-3 derived open-source platform for dispensing, mixing, spectral acquisition and human-in-the-loop optimization of liquid-phase chemistry. In preparation for *HardwareX*.
+
+[19] A. Escher, K. Lamberson, C. Tsai, S. Soonthornkit, M. Dodge, B. Bradsley, C.-H. Chang, **V.V.K. Doddapaneni\***. From print path to film structure: morphological evolution of tungsten oxide in atmospheric-pressure CVD printing. In preparation.
+
+## Conference proceedings
+
+[20] **V.V.K. Doddapaneni**, S. Lin. Finite element analysis of chemical reaction kinetics and transport phenomena of a solid-state combustion synthesis. *Proceedings of the COMSOL Conference*, 2019.
+
+[21] **V.V.K. Doddapaneni**, S. Lin. Numerical investigation of heat transfer and reaction kinetics during the self-propagating high-temperature synthesis of silicon nitride. *Advances in Ceramics for Environmental, Functional, Structural and Energy Applications*, 2018.
+
+[22] **V.V.K. Doddapaneni**, J. Lin, A. Hiranaka, T. Akiyama, S. Lin. Finite element analysis of the self-propagating high-temperature synthesis (SHS) of silicon nitride. *Proceedings of the 41st International Conference on Advanced Ceramics and Composites*, Ceramic Engineering and Science Proceedings, 2018.
+
+## Patents & invention disclosures
+
+[23] Composite wires for additive manufacturing of functional alloys. OSU invention disclosure OSU-24-23, May 2024 (co-inventor).
+
+[24] Apparatus for nanomaterial generation and printing. U.S. provisional patent application 63/556,805, Feb 2024 (co-inventor).
+
+[25] Print head for printing nanomaterials. U.S. patent application 17/814,914; US20230034642A1, Feb 2023; application allowed (co-inventor).
+
+## Presentations (first author)
+
+- Tailoring morphology of nanostructured materials in dry printing enabled by bottom-up strategies. MS&T, Pittsburgh, PA, Oct 2024 (oral).
+- Direct writing of metal-halide perovskites. 8th Nano Today Conference, San Diego, CA, Apr 2023 (oral).
+- Additive manufacturing of nanostructured tungsten for solar thermal applications. PNWAVS Symposium, Corvallis, OR, Sep 2021 (oral).
+- Digital fabrication of nanostructured metal-oxide coatings on silica sand: microstructure, thermal and optical properties. National Solar Conference (ASES), Boulder, CO, Aug 2021 (oral).
+- Aerosol jet printing of tungsten. PNWAVS Symposium, Pullman, WA, Sep 2019 (poster).

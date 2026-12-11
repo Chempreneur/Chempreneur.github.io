@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "V. Vinay K. Doddapaneni, Ph.D."
+  site-url: "https://chempreneur.github.io"
+  description: "Chemical engineer: materials formulation, surface engineering, sustainable materials and advanced manufacturing."
+  navbar:
+    right:
+      - text: About
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    center: "© 2026 V. Vinay K. Doddapaneni · Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: false

@@ -1,0 +1,44 @@
+---
+title: "Research"
+---
+
+<!-- DRAFT: written from the CV. Edit the vision to match your research statement. -->
+
+## Vision
+
+I develop **scalable, low-waste ways to make functional materials**: printing and depositing nanomaterials exactly where they are needed, and using physics-based models and data-driven optimization to move those processes from the lab bench to manufacturing.
+
+## Research directions
+
+### 1. Solventless (vapor-phase) printing of nanomaterials
+
+I helped develop vapor-phase printing apparatus that deposits nanostructured metals and metal oxides without solvents, an approach covered by a U.S. patent application (allowed) and a provisional application. My current work uses localized chemical vapor deposition and microreactor-assisted deposition to grow thin metal-oxide films and control their morphology.
+
+*Related: [3], [19]; patents [24], [25]*
+
+### 2. Multimetal and composite additive manufacturing
+
+I engineered a selective inkjet-doping system for laser powder bed fusion. It places a second-phase material only where it is needed, with minimal material loss, and was used to make stainless steel–copper composites with improved thermal conductivity and an oxide-dispersion-strengthened steel heat exchanger. I am extending this work to core-sheath wire feedstock for directed energy deposition.
+
+*Related: [7], [8], [12], [14], [16], [17]; invention disclosure [23]*
+
+### 3. Materials and processes for semiconductors and thermal management
+
+At Carnegie Mellon, I developed data-driven nanomaterial ink formulations and physics-based heat-transfer models for thermal management of integrated-circuit packages, and worked with industrial partners on heat spreaders for AI chips. At Oregon State, I am now building a *frugal twin*, a low-cost digital twin, of an electrodeposition process for metal interconnects.
+
+### 4. Sustainable materials and open-source hardware
+
+I research waste valorization, help coordinate a DHS-ARI project, and am a member of a winning team in the NASA Lunar Recycle Challenge. With undergraduate mentees, I built OPENDiMSO, an open-source platform adapted from a consumer 3D printer that dispenses and mixes liquids, records spectra and supports human-in-the-loop optimization.
+
+*Related: [18]*
+
+## Funding & awards
+
+- Gordon and Betty Moore Foundation Postdoctoral Funding through Oregon State University, 2026–2027
+- NASA Lunar Recycle Challenge: Phase II Milestone Round (2026) and Phase I (2025), winning team member
+- Accelerator Innovation and Development (AID) Fund, commercialization prototype team award, 2026
+- Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University, 2024
+- ACS Green Chemistry and Sustainable Energy Summer School, 2022
+- RAPID internship, 2021
+
+Numbers in brackets refer to the [Publications](publications.qmd) page.

@@ -1,0 +1,5 @@
+/* Small tweaks on top of the Cosmo / Darkly themes */
+body { font-size: 1.05rem; line-height: 1.65; }
+h2 { margin-top: 2rem; border-bottom: 1px solid rgba(127,127,127,.25); padding-bottom: .3rem; }
+.callout { margin: 1.5rem 0; }
+.btn { margin-top: .5rem; }
