@@ -82,7 +82,7 @@ Composite wire feedstock for printing functional alloys by additive manufacturin
 
 ## Working with industry
 
-Much of my research has been shaped by industry needs. As a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University, I worked with an industry partner on processing methods for highly conductive substrates used in thermal management of AI chips. At Oregon State, I have contributed to scale-up and commercialization planning for vapor-phase printing with out industrial partner. Earlier, as a chemical engineering intern at Sika Sarnafil, I worked with production and R&D teams to reduce polymer-extrusion defects and improve membrane quality.
+Much of my research has been shaped by industry needs. As a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University, I worked with an industry partner on processing methods for highly conductive substrates used in thermal management of AI chips. At Oregon State, I have contributed to scale-up and commercialization planning for vapor-phase printing with our industrial partner. Earlier, as a chemical engineering intern at Sika Sarnafil, I worked with production and R&D teams to reduce polymer-extrusion defects and improve membrane quality.
 
 ## Beyond the lab
 
