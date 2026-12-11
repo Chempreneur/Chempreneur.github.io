@@ -22,8 +22,7 @@ I am a chemical engineer working on **materials formulation, surface engineering
 
 My work spans nanomaterial inks and vapor-phase "dry" printing, multimetal additive manufacturing, thin-film deposition for semiconductor interconnects, and thermal management for integrated-circuit packages. I hold a Ph.D. in Chemical Engineering from Oregon State University and was a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University.
 
-::: {.callout-note appearance="simple"}
-**I am on the job market** for tenure-track faculty positions and industry R&D roles.
+
 [Academic CV](files/cv-academic.pdf) · [Industry résumé](files/resume-industry.pdf) · [Research statement](files/research-statement.pdf)
 :::
 
