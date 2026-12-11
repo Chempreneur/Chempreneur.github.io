@@ -1,40 +1,113 @@
 ---
-title: "V. Vinay K. Doddapaneni, Ph.D."
-subtitle: "Research Associate · School of Chemical, Biological and Environmental Engineering · Oregon State University"
-about:
-  template: trestles
-  image: files/photo.jpg
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:doddapav@oregonstate.edu
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/v-vinay-k-doddapaneni-ph-d-842a4b147/
-    - text: Google Scholar
-      href: https://scholar.google.com/citations?user=YOUR-ID
-    - icon: github
-      text: GitHub
-      href: https://github.com/Chempreneur
+pagetitle: "V. Vinay K. Doddapaneni, Ph.D."
 ---
+
+:::::: {.grid .about-grid}
+
+::::: {.g-col-12 .g-col-lg-4 .about-side}
+
+![](files/photo.jpg){.about-photo fig-alt="Photo of V. Vinay K. Doddapaneni"}
+
+[V. Vinay K. Doddapaneni, Ph.D.]{.about-name}
+
+[Research Associate<br>School of Chemical, Biological and Environmental Engineering<br>Oregon State University]{.about-role}
+
+::: {.side-section}
+Vinay is a Research Associate in the School of Chemical, Biological and Environmental Engineering at Oregon State University (OSU). Before returning to OSU, he was a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University, where he worked with an industry partner to develop processing methods for highly conductive substrates used in thermal management of AI chips. He received his Ph.D. in Chemical Engineering from OSU under the direction of Prof. Chih-hung Chang.
+:::
+
+::: {.about-links}
+<a class="btn btn-outline-secondary btn-sm" href="mailto:doddapav@oregonstate.edu"><i class="bi bi-envelope"></i> Email</a>
+<a class="btn btn-outline-secondary btn-sm" href="https://www.linkedin.com/in/v-vinay-k-doddapaneni-ph-d-842a4b147/"><i class="bi bi-linkedin"></i> LinkedIn</a>
+<a class="btn btn-outline-secondary btn-sm" href="https://scholar.google.com/citations?user=YOUR-ID"><i class="bi bi-mortarboard"></i> Scholar</a>
+<a class="btn btn-outline-secondary btn-sm" href="https://github.com/Chempreneur"><i class="bi bi-github"></i> GitHub</a>
+:::
+
+::: {.side-section}
+#### Research interests
+[Additive manufacturing]{.chip} [Microreactors]{.chip} [Nanomanufacturing]{.chip} [Multi-material]{.chip} [Sustainable materials]{.chip} [In-situ monitoring]{.chip} [Frugal twins]{.chip}
+:::
+
+::: {.side-section}
+#### Location
+<i class="bi bi-geo-alt"></i> Corvallis, Oregon, USA
+:::
+
+:::::
+
+::::: {.g-col-12 .g-col-lg-8 .about-main}
 
 I am a chemical engineer working on **materials formulation, surface engineering, sustainable materials and advanced manufacturing**. I combine experimental research, physics-based modeling and industrial collaboration to develop functional materials and processes that scale.
 
-My work spans nanomaterial inks and vapor-phase "dry" printing, multimetal additive manufacturing, thin-film deposition, and thermal management. I hold a Ph.D. in Chemical Engineering from Oregon State University and was a Manufacturing Futures Institute Postdoctoral Fellow at Carnegie Mellon University.
-
-
-
 ## Highlights
 
-- **2026–27**: Postdoctoral Research Funded by Gordon and Betty Moore Foundation through Oregon State University
-- **2026**: NASA Lunar Recycle Challenge, Phase II Milestone Round, winning team (Phase I winner in 2025)
-- **2026**: Accelerator Innovation and Development (AID) Fund team award to build a commercialization prototype
-- **2024**: Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University
-- 15 peer-reviewed papers · 3 patent filings and invention disclosures · 25+ students mentored
+```{=html}
+<!-- HIGHLIGHTS: to add one, copy a whole carousel-item block, edit it, and add one more button in the list at the bottom (increase the number). Only the first item has "active". -->
+<div id="hl" class="carousel slide hl-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="hl-slide"><span class="hl-tag">Funding</span><span class="hl-date">2026–27</span><p>Postdoctoral research funded by the Gordon and Betty Moore Foundation through Oregon State University.</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Award</span><span class="hl-date">2026</span><p>Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Commercialization</span><span class="hl-date">2026</span><p>Accelerator Innovation and Development (AID) Fund team award to build a commercialization prototype.</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Teaching</span><span class="hl-date">2026</span><p>Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2026</span><p>Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in <em>Small Methods</em>.</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Review of solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
+    </div>
+    <div class="carousel-item">
+      <div class="hl-slide"><span class="hl-tag">Fellowship</span><span class="hl-date">2024</span><p>Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.</p></div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#hl" data-bs-slide="prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+  <button class="carousel-control-next" type="button" data-bs-target="#hl" data-bs-slide="next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Highlight 1"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="1" aria-label="Highlight 2"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="2" aria-label="Highlight 3"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="3" aria-label="Highlight 4"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="4" aria-label="Highlight 5"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="5" aria-label="Highlight 6"></button>
+    <button type="button" data-bs-target="#hl" data-bs-slide-to="6" aria-label="Highlight 7"></button>
+  </div>
+</div>
+```
 
-## Expertise
+[15 peer-reviewed papers · 3 patent filings · 25+ students mentored]{.hl-stats}
 
-**Materials & formulation:** precursor inks, nanomaterials, functional composites, metal-oxide coatings, sustainable materials
-**Processes:** inkjet, aerosol jet and direct-ink-write printing · laser processing · CVD · electrodeposition · sputtering · evaporation · ion milling · RIE
-**Characterization:** SEM, plasma FIB/TEM, XRD/XRR, Raman, FTIR, UV–Vis, ellipsometry, TGA, DSC, confocal microscopy
-**Modeling & software:** COMSOL, ANSYS, MATLAB, Python, Fusion 360; finite element analysis of heat transfer, fluid flow and reaction kinetics
+## Research at a glance
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-4 .glance-card}
+<i class="bi bi-droplet-half glance-icon"></i>
+
+#### [Microreactor-assisted deposition](research.qmd#deposition){.stretched-link}
+Depositing thin films and coatings only where they are needed, from solution and vapor.
+:::
+::: {.g-col-12 .g-col-md-4 .glance-card}
+<i class="bi bi-grid-3x3-gap glance-icon"></i>
+
+#### [Voxel-level metal 3D printing](research.qmd#voxel){.stretched-link}
+Placing a second material exactly where it is needed inside metal parts.
+:::
+::: {.g-col-12 .g-col-md-4 .glance-card}
+<i class="bi bi-recycle glance-icon"></i>
+
+#### [Waste to resource](research.qmd#waste){.stretched-link}
+Turning waste into useful materials, and building open-source lab tools.
+:::
+::::
+
+[Explore my research →](research.qmd){.btn .btn-outline-secondary .mt-3}
+
+:::::
+
+::::::

@@ -48,3 +48,83 @@ h2 { margin-top: 2.5rem; border-bottom: 1px solid rgba(127,127,127,.25); padding
   border-radius: 8px;
   background: rgba(127,127,127,.08);
 }
+
+/* ---------- Skills cards on About page ---------- */
+.skill-card {
+  border: 1px solid rgba(127,127,127,.3);
+  border-radius: 8px;
+  padding: .9rem 1.1rem 1rem;
+}
+.skill-card h4 { margin: 0 0 .6rem; font-size: 1.05rem; color: #D73F09; }
+.chip {
+  display: inline-block;
+  padding: .15rem .65rem;
+  margin: 0 .3rem .4rem 0;
+  border-radius: 999px;
+  font-size: .85rem;
+  border: 1px solid rgba(215, 63, 9, .45);
+  background: rgba(215, 63, 9, .08);
+  white-space: nowrap;
+}
+
+/* ---------- Custom About layout ---------- */
+.about-grid { margin-top: 1.5rem; }
+.about-side { text-align: center; }
+@media (min-width: 992px) {
+  .about-side {
+    position: sticky; top: 80px; align-self: start;
+    border-right: 1px solid rgba(127,127,127,.25);
+    padding-right: 2rem;
+  }
+  .about-main { padding-left: 2rem;
+  }
+}
+.about-photo { width: 240px; height: 240px; object-fit: cover; object-position: center 30%; border-radius: 50%; margin-bottom: .75rem; }
+.about-name { display: block; font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin-bottom: .4rem; }
+.about-role { display: block; font-size: 1rem; opacity: .85; line-height: 1.45; }
+.about-links { margin: 1rem 0 .5rem; }
+.about-links .btn { margin: .2rem .1rem; }
+.side-section { text-align: left; margin-top: 1.5rem; font-size: .95rem; }
+.side-section h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #D73F09; margin-bottom: .6rem; border-bottom: 1px solid rgba(127,127,127,.25); padding-bottom: .3rem; }
+.side-section p { margin-bottom: .6rem; line-height: 1.4; }
+.about-main > h2:first-of-type { margin-top: 1.75rem; }
+
+/* ---------- Research at a glance cards ---------- */
+.glance-card {
+  border: 1px solid rgba(127,127,127,.3);
+  border-radius: 10px;
+  padding: 1.1rem 1.2rem;
+  transition: transform .15s, box-shadow .15s;
+}
+.glance-card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+.glance-card h4 { font-size: 1.05rem; margin: .4rem 0 .4rem; }
+.glance-card p { margin: 0; font-size: .95rem; }
+.glance-icon { font-size: 1.8rem; color: #D73F09; }
+
+/* ---------- Rotating highlights ---------- */
+.hl-carousel {
+  border: 1px solid rgba(127,127,127,.3);
+  border-left: 5px solid #D73F09;
+  border-radius: 10px;
+  padding: 1.2rem 3.5rem 2.2rem;
+  background: rgba(215, 63, 9, .04);
+}
+.hl-slide { min-height: 5.5rem; }
+.hl-slide p { font-size: 1.15rem; margin: .5rem 0 0; }
+.hl-tag {
+  display: inline-block; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
+  color: #fff; background: #D73F09; border-radius: 999px; padding: .1rem .6rem; margin-right: .5rem;
+}
+.hl-date { font-weight: 600; opacity: .8; }
+.hl-carousel .carousel-control-prev, .hl-carousel .carousel-control-next {
+  width: 3rem; color: inherit; opacity: .55; font-size: 1.4rem;
+}
+.hl-carousel .carousel-control-prev:hover, .hl-carousel .carousel-control-next:hover { opacity: 1; }
+.hl-carousel .carousel-indicators { margin-bottom: .5rem; }
+.hl-carousel .carousel-indicators [data-bs-target] { background-color: #D73F09; width: 18px; height: 4px; }
+.hl-stats { display: block; margin-top: .8rem; opacity: .8; font-size: .95rem; }
+.glance-card { position: relative; cursor: pointer; }
+.glance-card h4 a { color: inherit; text-decoration: none; }
+.glance-card:hover h4 a { color: #D73F09; }
+.research-row h3 { scroll-margin-top: 90px; }
+.glance-card .stretched-link::after { z-index: 2; }

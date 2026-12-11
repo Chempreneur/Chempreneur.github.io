@@ -17,7 +17,7 @@ To make materials manufacturing more precise and scalable, and to turn promising
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 1 · Making materials right where they are needed
+### 1 · Making materials right where they are needed {#deposition}
 **Microreactor-assisted deposition**
 
 Most thin films are made in large batches and then patterned, which wastes much of the material. Microreactor-assisted deposition takes a different approach: it produces reactive species continuously and delivers them only where the film is needed.
@@ -36,7 +36,7 @@ I also co-invented V-MAND, a solvent-free version that works in the vapor phase,
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 2 · Voxel-level control in metal additive manufacturing
+### 2 · Voxel-level control in metal additive manufacturing {#voxel}
 **Placing a second material exactly where it is needed**
 
 Metal 3D printers usually print a single alloy, yet many applications need a part that is strong in one place and highly conductive in another. Our team engineered an inkjet system that "dopes" a laser powder bed fusion printer, adding a second material voxel by voxel, only where it is needed and with almost no waste.
@@ -52,7 +52,7 @@ My role was to develop the ink formulations for the inkjet and material jetting 
 
 :::: {.columns .research-row}
 ::: {.column width="58%"}
-### 3 · From waste to resource
+### 3 · From waste to resource {#waste}
 **Sustainable materials and open-source tools**
 
 Manufacturing should be sustainable as well as precise. I research ways to turn waste streams into useful materials, and I am a member of the team that won Phase I (2025) and the Phase II Milestone Round (2026) of NASA's Lunar Recycle Challenge.
