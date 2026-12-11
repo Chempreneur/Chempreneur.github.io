@@ -51,7 +51,7 @@ I am a chemical engineer working on **materials formulation, surface engineering
 - Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
 - Teaching | 2026 | Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.
 - Publication | 2026 | Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in *Small Methods*.
-- Publication | 2025 | Review of solventless printing technologies published in *Advanced Functional Materials*.
+- Publication | 2025 | Perspective on solventless printing technologies published in *Advanced Functional Materials*.
 - Fellowship | 2024 | Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.
 :::
 
