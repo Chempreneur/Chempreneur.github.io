@@ -37,7 +37,7 @@ Vinay is a Research Associate in the School of Chemical, Biological and Environm
 
 ::::: {.g-col-12 .g-col-lg-8 .about-main}
 
-I am a chemical engineer working on **materials formulation, surface engineering, sustainable materials and advanced manufacturing**. I combine experimental research, physics-based modeling and industrial collaboration to develop functional materials and processes that scale.
+I am a chemical engineer working on **materials formulations, surface engineering, sustainable materials and advanced manufacturing**. I combine experimental research, physics-based modeling and industrial collaboration to develop functional materials and processes that scale.
 
 ## Highlights
 
