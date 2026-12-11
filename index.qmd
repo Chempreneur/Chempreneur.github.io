@@ -61,7 +61,7 @@ I am a chemical engineer working on **materials formulations, surface engineerin
       <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2026</span><p>Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in <em>Small Methods</em>.</p></div>
     </div>
     <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Review of solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
+      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Perspective on solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
     </div>
     <div class="carousel-item">
       <div class="hl-slide"><span class="hl-tag">Fellowship</span><span class="hl-date">2024</span><p>Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.</p></div>
