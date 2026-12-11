@@ -25,7 +25,7 @@ Vinay is a Research Associate in the School of Chemical, Biological and Environm
 
 ::: {.side-section}
 #### Research interests
-[Additive manufacturing]{.chip} [Microreactors]{.chip} [Nanomanufacturing]{.chip} [Multi-material]{.chip} [Sustainable materials]{.chip} [In-situ monitoring]{.chip} [Frugal twins]{.chip}
+[Additive manufacturing]{.chip} [Microreactors]{.chip} [Nanomanufacturing]{.chip} [Multi-materials]{.chip} [Sustainable materials]{.chip} [In-situ monitoring]{.chip} [Frugal twins]{.chip}
 :::
 
 ::: {.side-section}
