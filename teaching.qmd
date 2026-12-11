@@ -39,7 +39,7 @@ Core engineering course on stress, strain and the behavior of materials under lo
 
 Led recitation sessions on problem solving and open-ended conceptual questions in three courses:
 
-[Thermodynamics]{.chip} [Energy balances]{.chip} [Transport phenomena]{.chip}
+[Thermodynamics, CHE 311]{.chip} [Energy balances, CBEE 212]{.chip} [Transport phenomena III, CHE 333]{.chip}
 :::
 ::::
 
