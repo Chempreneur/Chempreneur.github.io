@@ -2,43 +2,131 @@
 title: "Research"
 ---
 
-<!-- DRAFT: written from the CV. Edit the vision to match your research statement. -->
+::: {.lead}
+**What if you could print a functional material exactly where it is needed, with no solvent, no mask and almost no waste?**
+:::
 
-## Vision
+Most of the materials inside a chip, a heat exchanger or a solar cell are made in large batches and then cut, etched or machined down to size. Much of that material is thrown away. I work on the opposite approach: **building functional materials bottom-up, one layer and one location at a time**, and on the models and data that make these processes reliable enough for industry.
 
-I develop **scalable, low-waste ways to make functional materials**: printing and depositing nanomaterials exactly where they are needed, and using physics-based models and data-driven optimization to move those processes from the lab bench to manufacturing.
+::: {.goal-box}
+#### My goal
+Make advanced manufacturing **cleaner, cheaper and more precise** by combining materials chemistry, printing and deposition processes, and physics-based models, and by taking these ideas from the lab bench to industrial partners.
+:::
 
-## Research directions
+---
 
-### 1. Solventless (vapor-phase) printing of nanomaterials
+## What I work on
 
-I helped develop vapor-phase printing apparatus that deposits nanostructured metals and metal oxides without solvents, an approach covered by a U.S. patent application (allowed) and a provisional application. My current work uses localized chemical vapor deposition and microreactor-assisted deposition to grow thin metal-oxide films and control their morphology.
+:::: {.columns .research-row}
+::: {.column width="58%"}
+### 1 · Printing without ink
+**Solventless, vapor-phase printing of nanomaterials**
 
-*Related: [3], [19]; patents [24], [25]*
+Conventional printed electronics rely on inks full of solvents and additives that must be burned off afterwards. I help develop printers that create nanomaterials in the gas phase and deposit them directly onto a surface, giving cleaner films and more choice of materials.
 
-### 2. Multimetal and composite additive manufacturing
+- Co-inventor on a print head and a nanomaterial-generation apparatus (one U.S. patent application allowed, one provisional application filed)
+- Now using localized chemical vapor deposition to grow metal-oxide films and control their structure layer by layer
+- Working with industry partners on scale-up and commercialization
 
-I engineered a selective inkjet-doping system for laser powder bed fusion. It places a second-phase material only where it is needed, with minimal material loss, and was used to make stainless steel–copper composites with improved thermal conductivity and an oxide-dispersion-strengthened steel heat exchanger. I am extending this work to core-sheath wire feedstock for directed energy deposition.
+[Read more: review in *Advanced Functional Materials* (2025) →](publications.qmd)
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+<!-- Upload files/research-vapor.jpg, then delete the two comment markers around the next line -->
+<!-- ![Vapor-phase printing of a nanostructured film.](files/research-vapor.jpg) -->
+:::
+::::
 
-*Related: [7], [8], [12], [14], [16], [17]; invention disclosure [23]*
+:::: {.columns .research-row}
+::: {.column width="58%"}
+### 2 · Two metals, one print
+**Multimetal and composite 3D printing**
 
-### 3. Materials and processes for semiconductors and thermal management
+Metal 3D printers usually print a single alloy. Many applications, though, need a part that is strong in one place and highly conductive in another. I engineered an inkjet system that "dopes" a laser powder bed fusion printer, adding a second material only where it is needed and wasting almost none.
 
-At Carnegie Mellon, I developed data-driven nanomaterial ink formulations and physics-based heat-transfer models for thermal management of integrated-circuit packages, and worked with industrial partners on heat spreaders for AI chips. At Oregon State, I am now building a *frugal twin*, a low-cost digital twin, of an electrodeposition process for metal interconnects.
+- Stainless steel–copper composites with much higher thermal conductivity than steel alone
+- An oxide-dispersion-strengthened steel microchannel heat exchanger
+- Now extending the idea to coated and core-sheath wire feedstock for directed energy deposition
 
-### 4. Sustainable materials and open-source hardware
+[Read more: papers in *Additive Manufacturing*, *J. Manuf. Sci. Eng.* →](publications.qmd)
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+<!-- ![Selectively doped stainless steel–copper part.](files/research-multimetal.jpg) -->
+:::
+::::
 
-I research waste valorization, help coordinate a DHS-ARI project, and am a member of a winning team in the NASA Lunar Recycle Challenge. With undergraduate mentees, I built OPENDiMSO, an open-source platform adapted from a consumer 3D printer that dispenses and mixes liquids, records spectra and supports human-in-the-loop optimization.
+:::: {.columns .research-row}
+::: {.column width="58%"}
+### 3 · Keeping chips cool and connected
+**Materials and processes for semiconductors**
 
-*Related: [18]*
+Chips for AI produce intense, concentrated heat, and the metal wiring inside them keeps shrinking. At Carnegie Mellon, I designed nanomaterial inks and heat-transfer models for chip-package thermal management, and worked with industrial partners on heat spreaders for AI chips. At Oregon State, I am building a *frugal twin*, a low-cost digital model, of the electrodeposition process used to form metal interconnects.
 
-## Funding & awards
+- Data-driven ink formulation combined with physics-based thermal models
+- Plasma focused ion beam protocols for inspecting complex 3D-printed structures
+- Low-cost process monitoring and modeling for electrodeposition
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+<!-- ![Heat spreader / interconnect sample.](files/research-semiconductor.jpg) -->
+:::
+::::
 
-- Gordon and Betty Moore Foundation Postdoctoral Funding through Oregon State University, 2026–2027
-- NASA Lunar Recycle Challenge: Phase II Milestone Round (2026) and Phase I (2025), winning team member
+:::: {.columns .research-row}
+::: {.column width="58%"}
+### 4 · From waste to resource
+**Sustainable materials and open-source tools**
+
+Manufacturing should not only be precise but also sustainable. I research ways to turn waste streams into useful materials, as part of a DHS-ARI project and a winning team in NASA's Lunar Recycle Challenge. With undergraduate researchers, I also built **OPENDiMSO**, a low-cost, open-source platform made from a consumer 3D printer that dispenses and mixes liquids, records spectra and helps optimize chemistry with a human in the loop.
+
+- NASA Lunar Recycle Challenge: Phase I winner (2025) and Phase II Milestone Round winner (2026)
+- Open hardware that makes lab automation affordable for small labs and classrooms
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+<!-- ![The OPENDiMSO open-source platform.](files/research-opendimso.jpg) -->
+:::
+::::
+
+---
+
+## How I work
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-4 .how-card}
+#### Make it
+Formulate inks and precursors, then print and deposit them with inkjet, aerosol jet, direct-ink writing, CVD, electrodeposition and laser processing.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+#### Model it
+Use finite element models of heat transfer, fluid flow and reaction kinetics (COMSOL, ANSYS, Python) to understand and optimize each process.
+:::
+::: {.g-col-12 .g-col-md-4 .how-card}
+#### Scale it
+Work with industry on patents, scale-up and commercialization, so that lab results become real products.
+:::
+::::
+
+## Where this can go
+
+- Printed metal interconnects and thin films for **semiconductor packaging**
+- Lightweight, high-performance **heat exchangers** and heat spreaders
+- **Solar-thermal** and energy materials made by scalable, low-waste routes
+- **Recycling and in-space manufacturing** from waste feedstocks
+- **Affordable lab automation** for research and teaching
+
+## Funding & recognition
+
+- Gordon and Betty Moore Foundation postdoctoral funding, 2026–2027
+- NASA Lunar Recycle Challenge, winning team: Phase I (2025) and Phase II Milestone Round (2026)
 - Accelerator Innovation and Development (AID) Fund, commercialization prototype team award, 2026
 - Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University, 2024
-- ACS Green Chemistry and Sustainable Energy Summer School, 2022
-- RAPID internship, 2021
 
-Numbers in brackets refer to the [Publications](publications.qmd) page.
+::: {.cta-box}
+**Interested in collaborating, hiring, or joining a project?** [Get in touch →](mailto:doddapav@oregonstate.edu) · [See all publications →](publications.qmd)
+:::

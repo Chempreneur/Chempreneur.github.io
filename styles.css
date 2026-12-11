@@ -1,5 +1,50 @@
 /* Small tweaks on top of the Cosmo / Darkly themes */
 body { font-size: 1.05rem; line-height: 1.65; }
-h2 { margin-top: 2rem; border-bottom: 1px solid rgba(127,127,127,.25); padding-bottom: .3rem; }
-.callout { margin: 1.5rem 0; }
+h2 { margin-top: 2.5rem; border-bottom: 1px solid rgba(127,127,127,.25); padding-bottom: .3rem; }
 .btn { margin-top: .5rem; }
+
+/* About page: keep photo + name visible while scrolling */
+@media (min-width: 992px) {
+  .quarto-about-trestles .about-entity {
+    position: sticky;
+    top: 90px;
+    align-self: flex-start;
+  }
+}
+
+/* ---------- Research page ---------- */
+.lead { font-size: 1.35rem; margin: 1rem 0 1.25rem; }
+
+.goal-box {
+  border-left: 5px solid #D73F09;            /* accent colour */
+  background: rgba(215, 63, 9, 0.06);
+  padding: 1rem 1.5rem;
+  margin: 1.75rem 0;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+.goal-box h4 { margin-top: 0; color: #D73F09; }
+
+.research-row {
+  padding: 1.5rem 0 1.75rem;
+  border-bottom: 1px solid rgba(127,127,127,.2);
+  align-items: center;
+}
+.research-row h3 { margin-top: 0; color: #D73F09; }
+.research-row img { border-radius: 8px; width: 100%; }
+
+.how-card {
+  border: 1px solid rgba(127,127,127,.3);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+.how-card h4 { margin-top: 0; color: #D73F09; }
+
+.cta-box {
+  text-align: center;
+  font-size: 1.1rem;
+  padding: 1.25rem;
+  margin: 2.5rem 0 1rem;
+  border-radius: 8px;
+  background: rgba(127,127,127,.08);
+}
