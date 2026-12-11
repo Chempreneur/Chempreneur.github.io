@@ -86,23 +86,29 @@ I am a chemical engineer working on **materials formulation, surface engineering
 ## Research at a glance
 
 :::: {.grid}
-::: {.g-col-12 .g-col-md-4 .glance-card}
+::: {.g-col-12 .g-col-md-6 .glance-card}
 <i class="bi bi-droplet-half glance-icon"></i>
 
 #### [Microreactor-assisted deposition](research.qmd#deposition){.stretched-link}
 Depositing thin films and coatings only where they are needed, from solution and vapor.
 :::
-::: {.g-col-12 .g-col-md-4 .glance-card}
+::: {.g-col-12 .g-col-md-6 .glance-card}
 <i class="bi bi-grid-3x3-gap glance-icon"></i>
 
 #### [Voxel-level metal 3D printing](research.qmd#voxel){.stretched-link}
 Placing a second material exactly where it is needed inside metal parts.
 :::
-::: {.g-col-12 .g-col-md-4 .glance-card}
+::: {.g-col-12 .g-col-md-6 .glance-card}
 <i class="bi bi-recycle glance-icon"></i>
 
 #### [Waste to resource](research.qmd#waste){.stretched-link}
-Turning waste into useful materials, and building open-source lab tools.
+Turning waste streams into useful materials, as part of NASA's Lunar Recycle Challenge.
+:::
+::: {.g-col-12 .g-col-md-6 .glance-card}
+<i class="bi bi-cpu glance-icon"></i>
+
+#### [Frugal twins & open-source tools](research.qmd#frugal){.stretched-link}
+Low-cost digital twins and lab automation that make advanced manufacturing more accessible.
 :::
 ::::
 

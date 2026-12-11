@@ -50,12 +50,26 @@ My role was to develop the ink formulations for the inkjet and material jetting 
 :::
 ::::
 
-:::: {.columns .research-row}
+::::: {.columns .research-row}
 ::: {.column width="58%"}
 ### 3 · From waste to resource {#waste}
-**Sustainable materials and open-source tools**
+**Sustainable materials**
 
 Manufacturing should be sustainable as well as precise. I research ways to turn waste streams into useful materials, and I am a member of the team that won Phase I (2025) and the Phase II Milestone Round (2026) of NASA's Lunar Recycle Challenge.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+<!-- ![Waste-to-resource project.](files/research-waste.jpg) -->
+:::
+:::::
+
+::::: {.columns .research-row}
+::: {.column width="58%"}
+### 4 · Frugal twins and open-source lab tools {#frugal}
+**Low-cost monitoring and automation**
+
+Advanced manufacturing and lab-automation tools are often expensive and closed, which limits who can use them. I build frugal twins: low-cost digital models of manufacturing processes, paired with affordable sensors, that follow a process in real time and help optimize it. I am currently developing a frugal twin of the electrodeposition process used to form metal interconnects in semiconductor and metals manufacturing.
 
 With undergraduate researchers, I also built OPENDiMSO, a low-cost, open-source platform made from a consumer 3D printer. It dispenses and mixes liquids, records spectra and helps optimize chemistry with a human in the loop, making lab automation affordable for small labs and classrooms.
 :::
@@ -64,7 +78,7 @@ With undergraduate researchers, I also built OPENDiMSO, a low-cost, open-source 
 ::: {.column width="38%"}
 <!-- ![The OPENDiMSO open-source platform.](files/research-opendimso.jpg) -->
 :::
-::::
+:::::
 
 ## How I work
 
@@ -90,3 +104,14 @@ These processes can lead to catalysts with precisely engineered surfaces, multim
 ::: {.cta-box}
 **Interested in collaborating, hiring, or joining a project?** [Get in touch →](mailto:doddapav@oregonstate.edu) · [See all publications →](publications.qmd)
 :::
+
+```{=html}
+<script>
+window.addEventListener('load', function () {
+  if (location.hash) {
+    var el = document.querySelector(location.hash);
+    if (el) { setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 100); }
+  }
+});
+</script>
+```

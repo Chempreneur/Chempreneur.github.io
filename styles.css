@@ -128,3 +128,4 @@ h2 { margin-top: 2.5rem; border-bottom: 1px solid rgba(127,127,127,.25); padding
 .glance-card:hover h4 a { color: #D73F09; }
 .research-row h3 { scroll-margin-top: 90px; }
 .glance-card .stretched-link::after { z-index: 2; }
+#deposition, #voxel, #waste, #frugal { scroll-margin-top: 80px; }
