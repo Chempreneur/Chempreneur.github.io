@@ -97,7 +97,7 @@ I build low-cost, open-source tools so that small labs, small companies and clas
 <i class="bi bi-people glance-icon"></i>
 
 #### Workforce & access
-As a first-generation college graduate, I want research to be open to students from every path. I have brought community-college and undergraduate students into research through programs such as URSA Engage, the Intel Internship, the Johnson Internship Program and STEM Leaders, helping build the next semiconductor and manufacturing workforce.
+As a first-generation college graduate, I want research to be open to students from every path. I am fortunate to work with undergraduate students researchers through programs such as URSA Engage, the Intel Internship, the Johnson Internship Program and STEM Leaders, and helping build the next generation STEM workforce.
 :::
 ::: {.g-col-12 .g-col-md-4 .how-card}
 <i class="bi bi-journal-check glance-icon"></i>
