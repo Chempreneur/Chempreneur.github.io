@@ -11,9 +11,12 @@ Full statement: [PDF](files/teaching-statement.pdf)
 
 - **Strength of Materials** (ENGR 213), Spring 2027 (scheduled)
 - **Graduate Thermodynamics** (CHE 537), Spring 2026
-- **Thermodynamics** (CHE 311), Sep 2023 – Mar 2024
+- **Thermodynamics** (CHE 311), Sep 2023 – Dec 2023 and Jan 20244 - Mar 2024
 
-Earlier: graduate teaching assistant in thermodynamics, energy balances and transport phenomena (2017–2018).
+## Courses Assited (Graduate Teaching Assistant, Oregon State University)
+-**Thermodyamics** (CHE 311), Fall 2017, Mentor: Dr. Chih-Hung Chang
+-**Energy Balances** (CBEE 212), Winter 2018, Mentor: Dr. Adam Higgins
+-**Transport Phenomena III** (CHE 333), Spring 2018, Mentor: Dr. Greg Rorrer
 
 ## Mentoring
 
