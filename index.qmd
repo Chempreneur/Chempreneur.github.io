@@ -41,44 +41,48 @@ I am a chemical engineer working on **materials formulation, surface engineering
 
 ## Highlights
 
+<!-- HOW TO EDIT HIGHLIGHTS: one line per item, in the form  - Label | Date | Text
+     Leave the date empty if you don't want one:  - Label | | Text
+     Newest or most important first. The list turns into the rotating panel automatically. -->
+
+::: {.hl-source}
+- Funding | 2026–27 | Postdoctoral research funded by the Gordon and Betty Moore Foundation through Oregon State University.
+- Award | 2026 | Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).
+- Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
+- Teaching | 2026 | Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.
+- Publication | 2026 | Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in *Small Methods*.
+- Publication | 2025 | Review of solventless printing technologies published in *Advanced Functional Materials*.
+- Fellowship | 2024 | Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.
+:::
+
 ```{=html}
-<!-- HIGHLIGHTS: to add one, copy a whole carousel-item block, edit it, and add one more button in the list at the bottom (increase the number). Only the first item has "active". -->
-<div id="hl" class="carousel slide hl-carousel" data-bs-ride="carousel" data-bs-interval="5000">
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <div class="hl-slide"><span class="hl-tag">Funding</span><span class="hl-date">2026–27</span><p>Postdoctoral research funded by the Gordon and Betty Moore Foundation through Oregon State University.</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Award</span><span class="hl-date">2026</span><p>Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Commercialization</span><p>Two Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Teaching</span><span class="hl-date">2026</span><p>Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2026</span><p>Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in <em>Small Methods</em>.</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Publication</span><span class="hl-date">2025</span><p>Review of solventless printing technologies published in <em>Advanced Functional Materials</em>.</p></div>
-    </div>
-    <div class="carousel-item">
-      <div class="hl-slide"><span class="hl-tag">Fellowship</span><span class="hl-date">2024</span><p>Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.</p></div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#hl" data-bs-slide="prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
-  <button class="carousel-control-next" type="button" data-bs-target="#hl" data-bs-slide="next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Highlight 1"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="1" aria-label="Highlight 2"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="2" aria-label="Highlight 3"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="3" aria-label="Highlight 4"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="4" aria-label="Highlight 5"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="5" aria-label="Highlight 6"></button>
-    <button type="button" data-bs-target="#hl" data-bs-slide-to="6" aria-label="Highlight 7"></button>
-  </div>
-</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.hl-source').forEach(function (src, n) {
+    var items = Array.from(src.querySelectorAll('li'));
+    if (!items.length) return;
+    var id = 'hl' + n, slides = '', dots = '';
+    items.forEach(function (li, i) {
+      var p = li.innerHTML.split(/\s*\|\s*/);
+      var tag = (p[0] || '').trim(), date = (p[1] || '').trim(), text = p.slice(2).join(' ').trim();
+      slides += '<div class="carousel-item' + (i === 0 ? ' active' : '') + '"><div class="hl-slide">' +
+        (tag ? '<span class="hl-tag">' + tag + '</span>' : '') +
+        (date ? '<span class="hl-date">' + date + '</span>' : '') +
+        '<p>' + text + '</p></div></div>';
+      dots += '<button type="button" data-bs-target="#' + id + '" data-bs-slide-to="' + i + '"' +
+        (i === 0 ? ' class="active" aria-current="true"' : '') + ' aria-label="Highlight ' + (i + 1) + '"></button>';
+    });
+    var wrap = document.createElement('div');
+    wrap.id = id; wrap.className = 'carousel slide hl-carousel';
+    wrap.innerHTML = '<div class="carousel-inner">' + slides + '</div>' +
+      '<button class="carousel-control-prev" type="button" data-bs-target="#' + id + '" data-bs-slide="prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>' +
+      '<button class="carousel-control-next" type="button" data-bs-target="#' + id + '" data-bs-slide="next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>' +
+      '<div class="carousel-indicators">' + dots + '</div>';
+    src.replaceWith(wrap);
+    if (window.bootstrap) { new bootstrap.Carousel(wrap, { interval: 5000, ride: 'carousel' }); }
+  });
+});
+</script>
 ```
 
 [15 peer-reviewed papers · 3 patent filings · 25+ students mentored]{.hl-stats}
