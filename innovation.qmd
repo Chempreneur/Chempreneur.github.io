@@ -103,7 +103,7 @@ As a first-generation college graduate, I want research to be open to students f
 <i class="bi bi-journal-check glance-icon"></i>
 
 #### Service to the field
-I review manuscripts for *Additive Manufacturing*, *Scientific Reports* and the *Journal of Materials Research*.
+Reviewed manuscripts for *Additive Manufacturing*, *Scientific Reports*, *Progress in additive manufacturing*, *ACS sustainable chemistry & engineering*, and the *Journal of Materials Research*.
 :::
 ::::
 
