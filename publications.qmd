@@ -41,7 +41,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
 
 [16] C. Tsai, **V.V.K. Doddapaneni**, S. Yang, Z. Wang, S. Pasebani, D. Xu, M. Albert, C.-H. Chang. Oxide-coated 316L SS wire feedstock for metal matrix composites: coating chemistry and melt pool characteristics. *Applied Surface Science Advances*, under review.
 
-[17] C. Tsai, S. Yang, L. Bhatt, A. Escher, B. Kim, S. Chaudhary, C. Pan, K. Lee, S. Pasebani, M. Albert, C.-H. Chang, **V.V.K. Doddapaneni\***. Microstructure, tensile behavior and thermal properties of 316L SS–Cu composites fabricated via core-sheath wire directed energy deposition. *Materials Science and Engineering: A*, under review.
+[17] C. Tsai, S. Yang, L. Bhatt, A. Escher, B. Kim, S. Chaudhary, C. Pan, K. Lee, S. Pasebani, M. Albert, C.-H. Chang, **V.V.K. Doddapaneni\***. Microstructure, tensile behavior and thermal properties of 316L SS–Cu composites fabricated via core-sheath wire directed energy deposition. *Journal of Materials Research and Technology*, under review.
 
 ## In preparation
 
