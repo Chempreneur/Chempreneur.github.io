@@ -91,7 +91,7 @@ Much of my research has been shaped by industry needs. As a Manufacturing Future
 <i class="bi bi-unlock glance-icon"></i>
 
 #### Affordable, open tools
-I build low-cost, open-source tools so that small labs, small companies and classrooms can afford automation. OPENDiMSO turns a consumer 3D printer into a platform that dispenses and mixes liquids and records spectra, and my frugal twins bring real-time process monitoring within reach of modest budgets.
+I build low-cost, open-source tools so that small labs, and classrooms can afford automation. OPENDiMSO turns a consumer 3D printer into a platform that dispenses and mixes liquids and records spectra, and my frugal twins bring real-time process monitoring within reach of modest budgets.
 :::
 ::: {.g-col-12 .g-col-md-4 .how-card}
 <i class="bi bi-people glance-icon"></i>
