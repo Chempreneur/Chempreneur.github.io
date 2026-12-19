@@ -46,6 +46,7 @@ I am a chemical engineer working on **materials formulation, surface engineering
      Newest or most important first. The list turns into the rotating panel automatically. -->
 
 ::: {.hl-source}
+- Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
 - Funding | 2026–27 | Postdoctoral research funded by the Gordon and Betty Moore Foundation through Oregon State University.
 - Award | 2026 | Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).
 - Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
