@@ -46,11 +46,11 @@ I am a chemical engineer working on **materials formulation, surface engineering
      Newest or most important first. The list turns into the rotating panel automatically. -->
 
 ::: {.hl-source}
-- Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
+- Commercialization |Dec 2026 | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype for semiconductor packaging application.
 - Funding | 2026–27 | Postdoctoral research funded by the Gordon and Betty Moore Foundation through Oregon State University.
 - Award | 2026 | Winning team, Phase II Milestone Round of NASA's Lunar Recycle Challenge (Phase I winner in 2025).
-- Commercialization | | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype.
-- Teaching | 2026 | Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.
+- Commercialization |Dec 2025 | Accelerator Innovation and Development (AID) Fund awards to build a commercialization prototype in collaboration with a startup.
+- Teaching | Spring 2026 | Taught Graduate Thermodynamics (CHE 537) at Oregon State University as instructor of record.
 - Publication | 2026 | Large-area Ti₃C₂Tₓ MXene films for transparent conductors and EMI shielding, published in *Small Methods*.
 - Publication | 2025 | Perspective on solventless printing technologies published in *Advanced Functional Materials*.
 - Fellowship | 2024 | Manufacturing Futures Institute Postdoctoral Fellowship, Carnegie Mellon University.
